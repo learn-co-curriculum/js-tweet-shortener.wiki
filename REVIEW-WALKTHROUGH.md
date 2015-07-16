@@ -76,7 +76,7 @@
      return tweet;
    }
 	```
-** NOTE ** Although your code is passing and the light is turning green, you will get `length undefined` error. This is regarding the test for the `shortenedTruncator` but it is a good opportunity to show the students how to debug. 
+**NOTE** Although your code is passing and the light is turning green, you will get `length undefined` error. This is regarding the test for the `shortenedTruncator` but it is a good opportunity to show the students how to debug. 
 	
 	## shortenedTruncator
 	
