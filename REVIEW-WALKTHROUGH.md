@@ -26,7 +26,9 @@
 	var shortenedTweet = [];
 	```
 	
-5. Now we need to `split` that tweet we passed in, which is a String to check if we need to substitute the word. **Ask** Is there a method in Ruby, that you remember? Google to see if there is something similar to the `split`method in Javascript. **Talk about** How to call the `dictionary` hash. It is not enough to just call `dictionary[word]` you have to write `tweetShortener.dictionary[word]`.
+5. Now we need to `split` that tweet we passed in, which is a String to check if we need to substitute the word. 
+**Ask the students** Is there a method in Ruby, that you remember? Google to see if there is something similar to the `split`method in Javascript. 
+**Talk about** How to call the `dictionary` hash. It is not enough to just call `dictionary[word]` you have to write `tweetShortener.dictionary[word]`.
 	
 	```javascript
     tweet.split(" ").forEach(function(word){
